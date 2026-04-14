@@ -72,3 +72,10 @@ Data is persisted to `localStorage` under the key `kanban-local-v1`. Use Export 
 ## License
 
 MIT — Copyright (c) 2026 SEN LLC (SEN 合同会社)
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/kanban-local/
+- 📝 dev.to: https://dev.to/sendotltd/a-local-kanban-board-with-html5-drag-and-drop-and-immutable-board-state-1i20
+<!-- /sen-publish:links -->
